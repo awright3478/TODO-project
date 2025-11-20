@@ -17,7 +17,7 @@ HTML Structure
   - Delete button
 ```
 
-**CSS Styling**
+CSS Styling
 ```
 - Clean, minimal design
 - Hover states
@@ -36,5 +36,8 @@ Project Structure
     -css
         -style.css - contains styling protocols for main todo page of application
     -js
-        -app.js - Defines listeners and corresponding fucntions for desired actions
-    index.html - our Html structure
+        -list.js - defines action listeners for functions corresponding to list specific page
+        -home.js - defines action listeners for functions correspoding to main page
+    -html
+        -index.html - Our main html page structure
+        -list.html - our list html page structure

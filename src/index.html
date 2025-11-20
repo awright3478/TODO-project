@@ -3,20 +3,21 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width", initial-scale="1.0">
-        <title>Todo App</title>
+        <title>Todo Lists - Home</title>
         <link rel="stylesheet" href="css/style.css">
     </head>
     <body>
         <div class="container">
-            <h1>My Todo App</h1>
+            <h1>My Todo Lists</h1>
             <div class="input-section">
-                <input type="text" id="todo-id" placeholder="Add a new todo...">
-                <button id="add-btn">Add</button>
+                <input type="text" id="list-name-input" placeholder="Add a new todo list...">
+                <button id="create-list-button">Add</button>
             </div>
-            <ul id="todo-list">
-                <!--Todos will be added here dynamically-->
+            <ul id="todo-lists">
+                <!--Todo lists will be added here dynamically-->
             </ul>
         </div>
-        <script src="js/app.js"></script>
+        <script src="js/storage.js"></script>
+        <script src="js/home.js"></script>
     </body>
 </html>
